@@ -1,0 +1,18 @@
+menu "NOUS WAVE network"
+config NOUS_MASTER
+    bool "Floor gateway (master)"
+    default n
+config NOUS_ADDRESS
+    int "Sensor address"
+    range 1 32
+    default 1
+config NOUS_TX
+    int "UART TX GPIO"
+    default 4
+config NOUS_RX
+    int "UART RX GPIO"
+    default 5
+config NOUS_RTS
+    int "RS485 DE/RE GPIO"
+    default 6
+endmenu
