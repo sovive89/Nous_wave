@@ -1,17 +1,5 @@
 menu "NOUS apartment sensor"
 config NOUS_MIC_ENABLE
- bool "Enable verified microphone wiring"
+ bool "Enable apartment board peripherals (verify electrical wiring first)"
  default n
-config NOUS_MIC_BCLK
- int "I2S BCLK GPIO"
- range 0 21
- default 4
-config NOUS_MIC_WS
- int "I2S WS GPIO"
- range 0 21
- default 5
-config NOUS_MIC_DIN
- int "I2S DIN GPIO"
- range 0 21
- default 6
 endmenu
